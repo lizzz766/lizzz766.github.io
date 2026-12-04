@@ -7,11 +7,17 @@ Personal academic website for Zhongze Li, PhD student in the Department of Elect
 1. Multi-timescale modeling and robust stability for converter-dominated power systems.
 2. Compositional and distributed stability analysis based on local device/network information.
 
-Related interests include nonlinear and hybrid converter dynamics, reproducible scientific computing, and human-guided AI-assisted research.
+3. Current Limit and Transient Stability, including nonlinear and hybrid converter dynamics.
+
+Related interests include reproducible scientific computing and human-guided AI-assisted research.
 
 ## Maintenance
 
 - `index.html`: biography, research interests, news, selected publications, software, teaching, and awards.
+- `research.html`: three research themes and research map.
+- `projects.html`: selected research projects and author-manuscript figures.
+- `notes.html`: introductory technical notes linked to public research.
+- `assets/figures/emt-rms/`: original vector illustrations from the EMT–RMS author manuscript.
 - `publications.html`: publication list with journal DOI and preprint links where available.
 - `assets/css/main.css`: shared local stylesheet.
 - `files/`: downloadable CV.
